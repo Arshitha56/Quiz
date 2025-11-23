@@ -1,0 +1,5 @@
+com\example\quiz\Question.class
+com\example\quiz\dao\questionRepo.class
+com\example\quiz\QuizApplication.class
+com\example\quiz\controller\quizController.class
+com\example\quiz\service\questionService.class
